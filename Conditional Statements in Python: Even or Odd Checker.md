@@ -29,3 +29,4 @@ ODD
 ```
 
 ## Result
+Thus a Python program has been created to check whether the given number is **even** or **odd** using `if...else` statements.
