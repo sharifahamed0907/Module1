@@ -35,3 +35,4 @@ c: 2
 d: 9
 ```
 ## Result
+Thus a Python program has been created that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
